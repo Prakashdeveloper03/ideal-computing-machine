@@ -8,11 +8,6 @@
 # Object files
 *.o
 
-# Generated assembly
-*.s
-# Keep runtime assembly source files
-!runtime/*.s
-
 # Editor/IDE
 .vscode/
 .idea/
