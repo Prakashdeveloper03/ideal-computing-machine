@@ -1,0 +1,9 @@
+# Default: treat everything as vendored (ignored for language stats)
+* linguist-vendored
+
+# Enable Go statistics
+*.go linguist-vendored=false
+*.go linguist-detectable
+
+# Documentation
+*.md linguist-documentation
